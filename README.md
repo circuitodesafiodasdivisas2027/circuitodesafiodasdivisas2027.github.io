@@ -1,0 +1,1 @@
+# circuitodesafiodasdivisas2027
